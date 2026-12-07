@@ -85,6 +85,7 @@ CHANNELS = [
     "devkz_jobs", #Dev KZ | Vacancy
     "olgaitvacancies", #Olga IT Vacancies
     "serbia_jobs", #Serbia IT Jobs [RU/UA/ENG]
+    "@jobs404", #404 jobs - ищи удаленную работу в IT здесь
     "it_jobs_serbia" #IT-Jobs Serbia | IT вакансии в Сербии
 ]
 
